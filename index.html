@@ -9,6 +9,7 @@
             --bg-color: #0f172a;
             --card-bg: #1e293b;
             --accent-color: #38bdf8;
+            --secondary-accent: #818cf8;
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
             --border-color: #334155;
@@ -367,6 +368,204 @@
             margin-bottom: 4px;
             font-size: 0.84rem;
         }
+
+        /* Win Probability Machine */
+        .wpm-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px;
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .wpm-header {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .wpm-header h2 {
+            margin: 0 0 6px 0;
+            color: var(--accent-color);
+            font-size: 1.4rem;
+        }
+
+        .wpm-header p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .wpm-selectors {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 16px;
+            align-items: end;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 720px) {
+            .wpm-selectors {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .wpm-select-box {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .wpm-select-box label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+        }
+
+        .wpm-select-box select {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 11px 14px;
+            font-size: 0.98rem;
+            font-weight: 600;
+            width: 100%;
+        }
+
+        .swap-btn {
+            background-color: var(--bg-color);
+            color: var(--accent-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .swap-btn:hover {
+            border-color: var(--accent-color);
+            background-color: rgba(56, 189, 248, 0.12);
+        }
+
+        .venue-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 26px;
+            flex-wrap: wrap;
+        }
+
+        .venue-btn {
+            background-color: var(--bg-color);
+            color: var(--text-muted);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 9px 16px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .venue-btn.active {
+            background-color: var(--accent-color);
+            color: #000;
+            border-color: var(--accent-color);
+        }
+
+        .wpm-results-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 720px) {
+            .wpm-results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .wpm-stat-box {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .wpm-stat-box.spread-box {
+            border-color: var(--accent-color);
+        }
+
+        .wpm-stat-label {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .wpm-stat-value {
+            font-size: 2rem;
+            font-weight: 800;
+            font-variant-numeric: tabular-nums;
+            line-height: 1.15;
+        }
+
+        .wpm-stat-sub {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 6px;
+        }
+
+        .prob-bar-wrap {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            height: 18px;
+            overflow: hidden;
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .prob-bar-a {
+            background-color: var(--accent-color);
+            height: 100%;
+            transition: width 0.25s ease;
+        }
+
+        .prob-bar-b {
+            background-color: var(--secondary-accent);
+            height: 100%;
+            transition: width 0.25s ease;
+        }
+
+        .wpm-compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            font-size: 0.9rem;
+        }
+
+        .wpm-compare-table th, .wpm-compare-table td {
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .wpm-compare-table th {
+            cursor: default;
+        }
     </style>
 </head>
 <body>
@@ -382,6 +581,7 @@
         <button class="tab-btn" onclick="switchTab(event, 'players')">Player Metrics (RC7/adj)</button>
         <button class="tab-btn" onclick="switchTab(event, 'conferences')">Conference Rankings</button>
         <button class="tab-btn" onclick="switchTab(event, 'bracketology')">2026 Bracketology (64-Team)</button>
+        <button class="tab-btn" onclick="switchTab(event, 'winprob')">Win Probability Machine</button>
     </div>
 
     <!-- Kahl Index Rankings Tab -->
@@ -493,6 +693,72 @@
             <div class="quadrants-grid" id="quadrants-container"></div>
         </div>
     </div>
+
+    <!-- Win Probability Machine Tab -->
+    <div id="winprob" class="tab-content">
+        <div class="wpm-card">
+            <div class="wpm-header">
+                <h2>Win Probability Machine</h2>
+                <p>Calibrated Kahl Index Matchup Predictor • P(A) = 1 / (1 + e<sup>-0.3991 × (RAA<sub>A</sub> − RAA<sub>B</sub> + HFA)</sup>)</p>
+            </div>
+
+            <div class="wpm-selectors">
+                <div class="wpm-select-box">
+                    <label for="wpm-team-a">Team A</label>
+                    <select id="wpm-team-a" onchange="updateWinProbMachine()"></select>
+                </div>
+
+                <button type="button" class="swap-btn" onclick="swapWpmTeams()" title="Swap Teams">⇄ Swap</button>
+
+                <div class="wpm-select-box">
+                    <label for="wpm-team-b">Team B</label>
+                    <select id="wpm-team-b" onchange="updateWinProbMachine()"></select>
+                </div>
+            </div>
+
+            <div class="venue-toggle" id="venue-toggle">
+                <button type="button" class="venue-btn active" data-venue="neutral" onclick="setWpmVenue('neutral')">Neutral Site (0.00 HFA)</button>
+                <button type="button" class="venue-btn" data-venue="homeA" onclick="setWpmVenue('homeA')">Team A Home (+0.38 RAA)</button>
+                <button type="button" class="venue-btn" data-venue="homeB" onclick="setWpmVenue('homeB')">Team B Home (+0.38 RAA)</button>
+            </div>
+
+            <div class="wpm-results-grid">
+                <div class="wpm-stat-box">
+                    <div class="wpm-stat-label" id="wpm-label-a">Team A Win %</div>
+                    <div class="wpm-stat-value" id="wpm-prob-a" style="color: var(--accent-color);">50.0%</div>
+                    <div class="wpm-stat-sub" id="wpm-sub-a">RAA: 0.00</div>
+                </div>
+
+                <div class="wpm-stat-box spread-box">
+                    <div class="wpm-stat-label">Projected Spread (Runs / 7)</div>
+                    <div class="wpm-stat-value" id="wpm-spread">PK (0.00)</div>
+                    <div class="wpm-stat-sub" id="wpm-spread-sub">Neutral Site</div>
+                </div>
+
+                <div class="wpm-stat-box">
+                    <div class="wpm-stat-label" id="wpm-label-b">Team B Win %</div>
+                    <div class="wpm-stat-value" id="wpm-prob-b" style="color: var(--secondary-accent);">50.0%</div>
+                    <div class="wpm-stat-sub" id="wpm-sub-b">RAA: 0.00</div>
+                </div>
+            </div>
+
+            <div class="prob-bar-wrap">
+                <div class="prob-bar-a" id="wpm-bar-a" style="width: 50%;"></div>
+                <div class="prob-bar-b" id="wpm-bar-b" style="width: 50%;"></div>
+            </div>
+
+            <table class="wpm-compare-table">
+                <thead>
+                    <tr>
+                        <th id="wpm-th-a">Team A</th>
+                        <th>Metric</th>
+                        <th id="wpm-th-b">Team B</th>
+                    </tr>
+                </thead>
+                <tbody id="wpm-compare-body"></tbody>
+            </table>
+        </div>
+    </div>
 </div>
 
 <script>
@@ -501,6 +767,11 @@
     let qualifiedPlayers = [];
     let conferenceRows = [];
     let tourneyTeamSet = new Set();
+    let wpmVenue = 'neutral';
+
+    // Empirically calibrated Kahl Index win probability constants
+    const KAHL_K = 0.3991;
+    const KAHL_HFA = 0.376;
 
     const CONF_OVERRIDES = {
         'West Florida': 'ASUN Conference',
@@ -876,7 +1147,139 @@
         document.getElementById('bracket-container').style.display = 'block';
     }
 
-    // 5. INITIALIZE DASHBOARD
+    // 5. WIN PROBABILITY MACHINE
+    function initWinProbMachine() {
+        const selA = document.getElementById('wpm-team-a');
+        const selB = document.getElementById('wpm-team-b');
+        const alphaTeams = [...allTeams].sort((a, b) => a.team.localeCompare(b.team));
+
+        const optionsHTML = alphaTeams.map(t =>
+            `<option value="${t.team}">${t.team} (#${t.rank} • ${Number(t.raa) >= 0 ? '+' : ''}${Number(t.raa).toFixed(2)} RAA)</option>`
+        ).join('');
+
+        selA.innerHTML = optionsHTML;
+        selB.innerHTML = optionsHTML;
+
+        // Default to #1 vs #2 overall if available
+        const rankedTeams = [...allTeams].sort((a, b) => a.rank - b.rank);
+        if (rankedTeams.length >= 2) {
+            selA.value = rankedTeams[0].team;
+            selB.value = rankedTeams[1].team;
+        }
+        updateWinProbMachine();
+    }
+
+    function setWpmVenue(venue) {
+        wpmVenue = venue;
+        document.querySelectorAll('#venue-toggle .venue-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.venue === venue);
+        });
+        updateWinProbMachine();
+    }
+
+    function swapWpmTeams() {
+        const selA = document.getElementById('wpm-team-a');
+        const selB = document.getElementById('wpm-team-b');
+        const temp = selA.value;
+        selA.value = selB.value;
+        selB.value = temp;
+
+        if (wpmVenue === 'homeA') setWpmVenue('homeB');
+        else if (wpmVenue === 'homeB') setWpmVenue('homeA');
+        else updateWinProbMachine();
+    }
+
+    function updateWinProbMachine() {
+        const nameA = document.getElementById('wpm-team-a').value;
+        const nameB = document.getElementById('wpm-team-b').value;
+        const teamA = allTeams.find(t => t.team === nameA);
+        const teamB = allTeams.find(t => t.team === nameB);
+        if (!teamA || !teamB) return;
+
+        const raaA = Number(teamA.raa);
+        const raaB = Number(teamB.raa);
+        const hfaAdj = wpmVenue === 'homeA' ? KAHL_HFA : (wpmVenue === 'homeB' ? -KAHL_HFA : 0);
+
+        // Site-adjusted run differential (Team A minus Team B)
+        const netDiffA = (raaA - raaB) + hfaAdj;
+        const probA = 1 / (1 + Math.exp(-KAHL_K * netDiffA));
+        const probB = 1 - probA;
+
+        const pctA = (probA * 100).toFixed(1);
+        const pctB = (probB * 100).toFixed(1);
+
+        document.getElementById('wpm-label-a').textContent = `${teamA.team} Win %`;
+        document.getElementById('wpm-label-b').textContent = `${teamB.team} Win %`;
+        document.getElementById('wpm-prob-a').textContent = `${pctA}%`;
+        document.getElementById('wpm-prob-b').textContent = `${pctB}%`;
+        document.getElementById('wpm-sub-a').textContent = `Rank #${teamA.rank} • RAA: ${raaA >= 0 ? '+' : ''}${raaA.toFixed(2)}`;
+        document.getElementById('wpm-sub-b').textContent = `Rank #${teamB.rank} • RAA: ${raaB >= 0 ? '+' : ''}${raaB.toFixed(2)}`;
+
+        document.getElementById('wpm-bar-a').style.width = `${pctA}%`;
+        document.getElementById('wpm-bar-b').style.width = `${pctB}%`;
+
+        // Projected Spread (Favorite minus Underdog in runs/7)
+        const spreadEl = document.getElementById('wpm-spread');
+        const spreadSubEl = document.getElementById('wpm-spread-sub');
+        const favMargin = Math.abs(netDiffA);
+
+        if (favMargin < 0.005) {
+            spreadEl.textContent = 'PK (0.00)';
+        } else if (netDiffA > 0) {
+            spreadEl.textContent = `${teamA.team} -${favMargin.toFixed(2)}`;
+        } else {
+            spreadEl.textContent = `${teamB.team} -${favMargin.toFixed(2)}`;
+        }
+
+        const venueText = wpmVenue === 'homeA'
+            ? `At ${teamA.team} (+0.38 HFA)`
+            : wpmVenue === 'homeB'
+                ? `At ${teamB.team} (+0.38 HFA)`
+                : 'Neutral Site (0.00 HFA)';
+        spreadSubEl.textContent = venueText;
+
+        // Side-by-side comparison table
+        document.getElementById('wpm-th-a').textContent = teamA.team;
+        document.getElementById('wpm-th-b').textContent = teamB.team;
+
+        const sosA = Number(teamA.sos ?? 0);
+        const sosB = Number(teamB.sos ?? 0);
+
+        document.getElementById('wpm-compare-body').innerHTML = `
+            <tr>
+                <td>#${teamA.rank}</td>
+                <td><strong>Kahl Index Rank</strong></td>
+                <td>#${teamB.rank}</td>
+            </tr>
+            <tr>
+                <td>${teamA.wins}-${teamA.losses}</td>
+                <td><strong>Record</strong></td>
+                <td>${teamB.wins}-${teamB.losses}</td>
+            </tr>
+            <tr>
+                <td><strong>${raaA >= 0 ? '+' : ''}${raaA.toFixed(2)}</strong></td>
+                <td><strong>Kahl Index (RAA)</strong></td>
+                <td><strong>${raaB >= 0 ? '+' : ''}${raaB.toFixed(2)}</strong></td>
+            </tr>
+            <tr>
+                <td>${sosA >= 0 ? '+' : ''}${sosA.toFixed(2)}</td>
+                <td><strong>Strength of Schedule (SOS)</strong></td>
+                <td>${sosB >= 0 ? '+' : ''}${sosB.toFixed(2)}</td>
+            </tr>
+            <tr>
+                <td>${Number(teamA.r_per_7).toFixed(2)}</td>
+                <td><strong>Runs Scored / 7 (R/7)</strong></td>
+                <td>${Number(teamB.r_per_7).toFixed(2)}</td>
+            </tr>
+            <tr>
+                <td>${Number(teamA.ra_per_7).toFixed(2)}</td>
+                <td><strong>Runs Allowed / 7 (RA/7)</strong></td>
+                <td>${Number(teamB.ra_per_7).toFixed(2)}</td>
+            </tr>
+        `;
+    }
+
+    // 6. INITIALIZE DASHBOARD
     async function initDashboard() {
         try {
             const [ratingsRes, playersRes, bracketRes] = await Promise.all([
@@ -902,6 +1305,7 @@
             document.getElementById('rankings-loading').style.display = 'none';
             document.getElementById('rankings-wrapper').style.display = 'block';
             renderRatingsTable();
+            initWinProbMachine();
 
             if (playersRes.ok) {
                 const rawPlayers = await playersRes.json();
