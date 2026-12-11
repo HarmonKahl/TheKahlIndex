@@ -591,6 +591,8 @@
                 <label for="rankings-conf-filter">Filter by Conference</label>
                 <select id="rankings-conf-filter" onchange="renderRatingsTable()">
                     <option value="ALL">All Conferences</option>
+                    <option value="P4">Power 4 (ACC, Big 12, Big Ten, SEC)</option>
+                    <option value="MID">Mid-Majors (Non-P4)</option>
                 </select>
             </div>
             <div class="filter-group">
@@ -608,7 +610,7 @@
                         <th onclick="sortRatings('team')">Team <span class="sort-ind" id="sort-r-team"></span></th>
                         <th onclick="sortRatings('conference')">Conference <span class="sort-ind" id="sort-r-conference"></span></th>
                         <th class="num" onclick="sortRatings('wins')">Record <span class="sort-ind" id="sort-r-wins"></span></th>
-                        <th class="num" onclick="sortRatings('raa')">Kahl Index <span class="sort-ind" id="sort-r-raa"></span></th>
+                        <th class="num" onclick="sortRatings('raa')" title="Runs Above Average">RAA <span class="sort-ind" id="sort-r-raa"></span></th>
                         <th class="num" onclick="sortRatings('sos')">SOS <span class="sort-ind" id="sort-r-sos"></span></th>
                         <th class="num" onclick="sortRatings('r_per_7')">R/7 <span class="sort-ind" id="sort-r-r_per_7"></span></th>
                         <th class="num" onclick="sortRatings('ra_per_7')">RA/7 <span class="sort-ind" id="sort-r-ra_per_7"></span></th>
@@ -780,6 +782,13 @@
         'Maryland-Baltimore County': 'America East Conference'
     };
 
+    const P4_CONFERENCES = new Set([
+        'ACC', 'Atlantic Coast Conference',
+        'Big 12', 'Big 12 Conference',
+        'Big Ten', 'Big Ten Conference',
+        'SEC', 'Southeastern Conference'
+    ]);
+
     const rSort = { key: 'rank', asc: true };
     const pSort = { key: 'rank', asc: true };
     const cSort = { key: 'rank', asc: true };
@@ -817,13 +826,20 @@
         renderRatingsTable();
     }
 
+    function matchesConferenceFilter(conf, filterVal) {
+        if (filterVal === 'ALL') return true;
+        if (filterVal === 'P4') return P4_CONFERENCES.has(conf);
+        if (filterVal === 'MID') return conf && !P4_CONFERENCES.has(conf) && conf !== 'Independent / Other';
+        return conf === filterVal;
+    }
+
     function renderRatingsTable() {
         const confFilter = document.getElementById('rankings-conf-filter').value;
         const search = document.getElementById('rankings-search').value.toLowerCase().trim();
         const tbodyEl = document.getElementById('rankings-body');
 
         let filtered = allTeams.filter(t =>
-            (confFilter === 'ALL' || t.conference === confFilter) &&
+            matchesConferenceFilter(t.conference, confFilter) &&
             (!search || t.team.toLowerCase().includes(search))
         );
         filtered = genericSort(filtered, rSort.key, rSort.asc);
