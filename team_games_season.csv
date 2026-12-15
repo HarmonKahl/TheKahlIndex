@@ -13411,8 +13411,8 @@ date,game_id,team,opponent,role,runs_for,runs_against,win,innings_batted,innings
 2026-04-20,6545349,New Haven,Mercyhurst,home,8,2,1,7.0,7.0
 2026-04-20,6546577,Western Ill.,Tennessee St.,away,9,20,0,5.0,5.0
 2026-04-20,6546577,Tennessee St.,Western Ill.,home,20,9,1,5.0,5.0
-2026-04-20,6551053,Kansas City,North Dakota St.,away,3,5,0,7.0,6.0
-2026-04-20,6551053,North Dakota St.,Kansas City,home,5,3,1,6.0,7.0
+2026-04-20,6551053,Kansas City,North Dakota St.,away,3,5,0,7.0,7.0
+2026-04-20,6551053,North Dakota St.,Kansas City,home,5,3,1,7.0,7.0
 2026-04-20,6552502,St. Thomas (MN),Green Bay,away,10,4,1,7.0,7.0
 2026-04-20,6552502,Green Bay,St. Thomas (MN),home,4,10,0,7.0,7.0
 2026-04-20,6552505,St. Thomas (MN),Green Bay,away,10,7,1,7.0,7.0
@@ -15845,6 +15845,10 @@ date,game_id,team,opponent,role,runs_for,runs_against,win,innings_batted,innings
 2026-05-16,6599891,Baylor,Wisconsin,home,5,2,1,6.0,7.0
 2026-05-16,6600786,West Florida,UAH,away,4,5,0,8.0,8.0
 2026-05-16,6600786,UAH,West Florida,home,5,4,1,8.0,8.0
+2026-05-16,6603121,Duke,Marshall,away,11,1,1,5.0,5.0
+2026-05-16,6603121,Marshall,Duke,home,1,11,0,5.0,5.0
+2026-05-16,6603128,Ole Miss,Boston U.,away,9,4,1,7.0,7.0
+2026-05-16,6603128,Boston U.,Ole Miss,home,4,9,0,7.0,7.0
 2026-05-17,6599787,Alabama,USC Upstate,away,9,0,1,7.0,7.0
 2026-05-17,6599787,USC Upstate,Alabama,home,0,9,0,7.0,7.0
 2026-05-17,6599794,LSU,Virginia Tech,away,7,2,1,7.0,7.0
@@ -15881,6 +15885,10 @@ date,game_id,team,opponent,role,runs_for,runs_against,win,innings_batted,innings
 2026-05-17,6599885,Arizona St.,Texas A&M,home,9,1,1,5.0,5.0
 2026-05-17,6599892,Texas,Baylor,away,7,0,1,7.0,7.0
 2026-05-17,6599892,Baylor,Texas,home,0,7,0,7.0,7.0
+2026-05-17,6603137,Duke,Arizona,away,8,6,1,7.0,7.0
+2026-05-17,6603137,Arizona,Duke,home,6,8,0,7.0,7.0
+2026-05-17,6603165,Arizona,Duke,away,4,9,0,7.0,7.0
+2026-05-17,6603165,Duke,Arizona,home,9,4,1,7.0,7.0
 2026-05-21,6599912,Georgia,Tennessee,away,1,3,0,7.0,6.0
 2026-05-21,6599912,Tennessee,Georgia,home,3,1,1,6.0,7.0
 2026-05-21,6603486,Oklahoma St.,Nebraska,away,1,8,0,7.0,7.0

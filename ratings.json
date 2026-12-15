@@ -21,31 +21,31 @@
     "losses": 9,
     "r_per_7": 12.46,
     "ra_per_7": 4.95,
-    "sos": 4.66
+    "sos": 4.67
   },
   {
     "rank": 3,
     "team": "Texas Tech",
     "conference": "Big 12 Conference",
-    "raa": 11.89,
+    "raa": 11.88,
     "games_played": 69,
     "wins": 60,
     "losses": 9,
     "r_per_7": 10.53,
     "ra_per_7": 2.77,
-    "sos": 3.98
+    "sos": 3.97
   },
   {
     "rank": 4,
     "team": "Arkansas",
     "conference": "Southeastern Conference",
-    "raa": 11.55,
+    "raa": 11.56,
     "games_played": 58,
     "wins": 46,
     "losses": 12,
     "r_per_7": 8.62,
     "ra_per_7": 3.13,
-    "sos": 5.9
+    "sos": 5.91
   },
   {
     "rank": 5,
@@ -75,7 +75,7 @@
     "rank": 7,
     "team": "Alabama",
     "conference": "Southeastern Conference",
-    "raa": 10.33,
+    "raa": 10.34,
     "games_played": 63,
     "wins": 55,
     "losses": 8,
@@ -99,31 +99,31 @@
     "rank": 9,
     "team": "Georgia",
     "conference": "Southeastern Conference",
-    "raa": 9.49,
+    "raa": 9.5,
     "games_played": 60,
     "wins": 40,
     "losses": 20,
     "r_per_7": 7.45,
     "ra_per_7": 3.53,
-    "sos": 5.41
+    "sos": 5.42
   },
   {
     "rank": 10,
     "team": "Texas A&M",
     "conference": "Southeastern Conference",
-    "raa": 9.19,
+    "raa": 9.2,
     "games_played": 55,
     "wins": 37,
     "losses": 18,
     "r_per_7": 7.43,
     "ra_per_7": 4.13,
-    "sos": 5.73
+    "sos": 5.74
   },
   {
     "rank": 11,
     "team": "Tennessee",
     "conference": "Southeastern Conference",
-    "raa": 9.12,
+    "raa": 9.13,
     "games_played": 60,
     "wins": 49,
     "losses": 11,
@@ -159,25 +159,25 @@
     "rank": 14,
     "team": "Virginia Tech",
     "conference": "Atlantic Coast Conference",
-    "raa": 8.23,
+    "raa": 8.25,
     "games_played": 58,
     "wins": 47,
     "losses": 11,
     "r_per_7": 8.63,
     "ra_per_7": 3.38,
-    "sos": 2.82
+    "sos": 2.84
   },
   {
     "rank": 15,
     "team": "Arizona",
     "conference": "Big 12 Conference",
-    "raa": 8.15,
-    "games_played": 55,
+    "raa": 7.99,
+    "games_played": 57,
     "wins": 37,
-    "losses": 18,
-    "r_per_7": 8.26,
-    "ra_per_7": 5.21,
-    "sos": 4.94
+    "losses": 20,
+    "r_per_7": 8.13,
+    "ra_per_7": 5.34,
+    "sos": 5.05
   },
   {
     "rank": 16,
@@ -193,18 +193,30 @@
   },
   {
     "rank": 17,
+    "team": "Duke",
+    "conference": "Atlantic Coast Conference",
+    "raa": 7.92,
+    "games_played": 62,
+    "wins": 45,
+    "losses": 17,
+    "r_per_7": 7.9,
+    "ra_per_7": 5.17,
+    "sos": 5.04
+  },
+  {
+    "rank": 18,
     "team": "Oregon",
     "conference": "Big Ten Conference",
-    "raa": 7.87,
+    "raa": 7.88,
     "games_played": 54,
     "wins": 41,
     "losses": 13,
     "r_per_7": 6.88,
     "ra_per_7": 3.89,
-    "sos": 4.72
+    "sos": 4.73
   },
   {
-    "rank": 18,
+    "rank": 19,
     "team": "Mississippi St.",
     "conference": "Southeastern Conference",
     "raa": 7.83,
@@ -216,28 +228,16 @@
     "sos": 5.43
   },
   {
-    "rank": 19,
-    "team": "Duke",
-    "conference": "Atlantic Coast Conference",
-    "raa": 7.67,
-    "games_played": 59,
-    "wins": 42,
-    "losses": 17,
-    "r_per_7": 7.78,
-    "ra_per_7": 5.23,
-    "sos": 4.96
-  },
-  {
     "rank": 20,
     "team": "Arizona St.",
     "conference": "Big 12 Conference",
-    "raa": 7.66,
+    "raa": 7.65,
     "games_played": 61,
     "wins": 44,
     "losses": 17,
     "r_per_7": 7.61,
     "ra_per_7": 4.32,
-    "sos": 4.21
+    "sos": 4.2
   },
   {
     "rank": 21,
@@ -255,37 +255,37 @@
     "rank": 22,
     "team": "South Carolina",
     "conference": "Southeastern Conference",
-    "raa": 7.24,
+    "raa": 7.25,
     "games_played": 60,
     "wins": 32,
     "losses": 28,
     "r_per_7": 5.34,
     "ra_per_7": 3.71,
-    "sos": 5.45
+    "sos": 5.46
   },
   {
     "rank": 23,
     "team": "Washington",
     "conference": "Big Ten Conference",
-    "raa": 7.18,
+    "raa": 7.19,
     "games_played": 56,
     "wins": 37,
     "losses": 19,
     "r_per_7": 6.77,
     "ra_per_7": 3.8,
-    "sos": 4.05
+    "sos": 4.06
   },
   {
     "rank": 24,
     "team": "Stanford",
     "conference": "Atlantic Coast Conference",
-    "raa": 7.06,
+    "raa": 7.07,
     "games_played": 52,
     "wins": 37,
     "losses": 15,
     "r_per_7": 7.22,
     "ra_per_7": 4.26,
-    "sos": 3.94
+    "sos": 3.95
   },
   {
     "rank": 25,
@@ -297,31 +297,31 @@
     "losses": 15,
     "r_per_7": 8.84,
     "ra_per_7": 3.85,
-    "sos": 1.84
+    "sos": 1.85
   },
   {
     "rank": 26,
     "team": "Ole Miss",
     "conference": "Southeastern Conference",
-    "raa": 6.53,
-    "games_played": 60,
-    "wins": 35,
+    "raa": 6.57,
+    "games_played": 61,
+    "wins": 36,
     "losses": 25,
-    "r_per_7": 6.13,
-    "ra_per_7": 4.73,
-    "sos": 4.96
+    "r_per_7": 6.18,
+    "ra_per_7": 4.71,
+    "sos": 4.94
   },
   {
     "rank": 27,
     "team": "Northwestern",
     "conference": "Big Ten Conference",
-    "raa": 6.23,
+    "raa": 6.24,
     "games_played": 50,
     "wins": 29,
     "losses": 21,
     "r_per_7": 6.83,
     "ra_per_7": 4.54,
-    "sos": 3.78
+    "sos": 3.79
   },
   {
     "rank": 28,
@@ -345,31 +345,31 @@
     "losses": 21,
     "r_per_7": 7.08,
     "ra_per_7": 4.76,
-    "sos": 3.44
+    "sos": 3.43
   },
   {
     "rank": 30,
     "team": "Georgia Tech",
     "conference": "Atlantic Coast Conference",
-    "raa": 5.84,
+    "raa": 5.86,
     "games_played": 60,
     "wins": 32,
     "losses": 28,
     "r_per_7": 6.0,
     "ra_per_7": 4.27,
-    "sos": 3.96
+    "sos": 3.98
   },
   {
     "rank": 31,
     "team": "Grand Canyon",
     "conference": "Mountain West Conference",
-    "raa": 5.71,
+    "raa": 5.7,
     "games_played": 60,
     "wins": 51,
     "losses": 9,
     "r_per_7": 6.77,
     "ra_per_7": 2.72,
-    "sos": 1.5
+    "sos": 1.49
   },
   {
     "rank": 32,
@@ -387,25 +387,25 @@
     "rank": 33,
     "team": "Clemson",
     "conference": "Atlantic Coast Conference",
-    "raa": 5.64,
+    "raa": 5.66,
     "games_played": 56,
     "wins": 34,
     "losses": 22,
     "r_per_7": 5.62,
     "ra_per_7": 4.14,
-    "sos": 4.01
+    "sos": 4.02
   },
   {
     "rank": 34,
     "team": "Virginia",
     "conference": "Atlantic Coast Conference",
-    "raa": 5.57,
+    "raa": 5.59,
     "games_played": 54,
     "wins": 40,
     "losses": 14,
     "r_per_7": 6.19,
     "ra_per_7": 3.65,
-    "sos": 2.88
+    "sos": 2.9
   },
   {
     "rank": 35,
@@ -423,31 +423,31 @@
     "rank": 36,
     "team": "Utah",
     "conference": "Big 12 Conference",
-    "raa": 5.43,
+    "raa": 5.42,
     "games_played": 56,
     "wins": 35,
     "losses": 20,
     "r_per_7": 6.37,
     "ra_per_7": 3.95,
-    "sos": 2.85
+    "sos": 2.84
   },
   {
     "rank": 37,
     "team": "North Carolina",
     "conference": "Atlantic Coast Conference",
-    "raa": 5.28,
+    "raa": 5.3,
     "games_played": 50,
     "wins": 32,
     "losses": 18,
     "r_per_7": 8.54,
     "ra_per_7": 5.8,
-    "sos": 2.39
+    "sos": 2.41
   },
   {
     "rank": 38,
     "team": "Auburn",
     "conference": "Southeastern Conference",
-    "raa": 5.22,
+    "raa": 5.23,
     "games_played": 53,
     "wins": 26,
     "losses": 27,
@@ -471,19 +471,19 @@
     "rank": 40,
     "team": "Penn St.",
     "conference": "Big Ten Conference",
-    "raa": 5.2,
+    "raa": 5.21,
     "games_played": 53,
     "wins": 33,
     "losses": 20,
     "r_per_7": 7.61,
     "ra_per_7": 4.82,
-    "sos": 2.25
+    "sos": 2.26
   },
   {
     "rank": 41,
     "team": "Louisville",
     "conference": "Atlantic Coast Conference",
-    "raa": 5.14,
+    "raa": 5.15,
     "games_played": 57,
     "wins": 44,
     "losses": 13,
@@ -501,7 +501,7 @@
     "losses": 19,
     "r_per_7": 7.0,
     "ra_per_7": 4.27,
-    "sos": 2.12
+    "sos": 2.11
   },
   {
     "rank": 43,
@@ -543,13 +543,13 @@
     "rank": 46,
     "team": "Baylor",
     "conference": "Big 12 Conference",
-    "raa": 4.53,
+    "raa": 4.52,
     "games_played": 58,
     "wins": 30,
     "losses": 28,
     "r_per_7": 4.71,
     "ra_per_7": 4.84,
-    "sos": 4.51
+    "sos": 4.5
   },
   {
     "rank": 47,
@@ -561,7 +561,7 @@
     "losses": 21,
     "r_per_7": 4.6,
     "ra_per_7": 2.95,
-    "sos": 2.67
+    "sos": 2.66
   },
   {
     "rank": 48,
@@ -579,13 +579,13 @@
     "rank": 49,
     "team": "Iowa St.",
     "conference": "Big 12 Conference",
-    "raa": 4.28,
+    "raa": 4.27,
     "games_played": 55,
     "wins": 32,
     "losses": 23,
     "r_per_7": 7.21,
     "ra_per_7": 6.17,
-    "sos": 3.08
+    "sos": 3.07
   },
   {
     "rank": 50,
@@ -603,13 +603,13 @@
     "rank": 51,
     "team": "Ohio St.",
     "conference": "Big Ten Conference",
-    "raa": 4.23,
+    "raa": 4.24,
     "games_played": 53,
     "wins": 26,
     "losses": 27,
     "r_per_7": 7.02,
     "ra_per_7": 6.39,
-    "sos": 3.44
+    "sos": 3.45
   },
   {
     "rank": 52,
@@ -621,7 +621,7 @@
     "losses": 26,
     "r_per_7": 5.47,
     "ra_per_7": 4.54,
-    "sos": 2.99
+    "sos": 2.98
   },
   {
     "rank": 53,
@@ -649,18 +649,6 @@
   },
   {
     "rank": 55,
-    "team": "Marshall",
-    "conference": "Sun Belt Conference",
-    "raa": 4.0,
-    "games_played": 55,
-    "wins": 37,
-    "losses": 18,
-    "r_per_7": 5.18,
-    "ra_per_7": 3.88,
-    "sos": 2.55
-  },
-  {
-    "rank": 56,
     "team": "Wisconsin",
     "conference": "Big Ten Conference",
     "raa": 3.99,
@@ -669,7 +657,19 @@
     "losses": 21,
     "r_per_7": 5.77,
     "ra_per_7": 5.73,
-    "sos": 3.79
+    "sos": 3.78
+  },
+  {
+    "rank": 56,
+    "team": "Marshall",
+    "conference": "Sun Belt Conference",
+    "raa": 3.89,
+    "games_played": 56,
+    "wins": 37,
+    "losses": 19,
+    "r_per_7": 5.13,
+    "ra_per_7": 4.04,
+    "sos": 2.64
   },
   {
     "rank": 57,
@@ -687,25 +687,25 @@
     "rank": 58,
     "team": "Boston U.",
     "conference": "Patriot League",
-    "raa": 3.61,
-    "games_played": 60,
+    "raa": 3.57,
+    "games_played": 61,
     "wins": 45,
-    "losses": 15,
-    "r_per_7": 8.25,
-    "ra_per_7": 3.86,
-    "sos": -0.94
+    "losses": 16,
+    "r_per_7": 8.18,
+    "ra_per_7": 3.96,
+    "sos": -0.81
   },
   {
     "rank": 59,
     "team": "NC St.",
     "conference": "Atlantic Coast Conference",
-    "raa": 3.56,
+    "raa": 3.57,
     "games_played": 53,
     "wins": 27,
     "losses": 26,
     "r_per_7": 5.71,
     "ra_per_7": 5.37,
-    "sos": 3.06
+    "sos": 3.07
   },
   {
     "rank": 60,
@@ -741,7 +741,7 @@
     "losses": 26,
     "r_per_7": 5.59,
     "ra_per_7": 5.94,
-    "sos": 3.54
+    "sos": 3.53
   },
   {
     "rank": 63,
@@ -771,19 +771,19 @@
     "rank": 65,
     "team": "South Alabama",
     "conference": "Sun Belt Conference",
-    "raa": 2.99,
+    "raa": 2.98,
     "games_played": 58,
     "wins": 31,
     "losses": 27,
     "r_per_7": 3.67,
     "ra_per_7": 3.71,
-    "sos": 2.88
+    "sos": 2.87
   },
   {
     "rank": 66,
     "team": "Charlotte",
     "conference": "American Athletic Conference",
-    "raa": 2.93,
+    "raa": 2.94,
     "games_played": 56,
     "wins": 31,
     "losses": 25,
@@ -813,7 +813,7 @@
     "losses": 22,
     "r_per_7": 6.45,
     "ra_per_7": 4.83,
-    "sos": 1.1
+    "sos": 1.09
   },
   {
     "rank": 69,
@@ -831,25 +831,25 @@
     "rank": 70,
     "team": "FIU",
     "conference": "Conference USA",
-    "raa": 2.82,
+    "raa": 2.81,
     "games_played": 52,
     "wins": 34,
     "losses": 18,
     "r_per_7": 5.58,
     "ra_per_7": 4.05,
-    "sos": 1.13
+    "sos": 1.12
   },
   {
     "rank": 71,
     "team": "App State",
     "conference": "Sun Belt Conference",
-    "raa": 2.81,
+    "raa": 2.8,
     "games_played": 50,
     "wins": 29,
     "losses": 21,
     "r_per_7": 7.52,
     "ra_per_7": 5.3,
-    "sos": 0.43
+    "sos": 0.42
   },
   {
     "rank": 72,
@@ -873,13 +873,13 @@
     "losses": 18,
     "r_per_7": 5.79,
     "ra_per_7": 3.43,
-    "sos": 0.17
+    "sos": 0.16
   },
   {
     "rank": 74,
     "team": "Notre Dame",
     "conference": "Atlantic Coast Conference",
-    "raa": 2.66,
+    "raa": 2.67,
     "games_played": 53,
     "wins": 25,
     "losses": 28,
@@ -909,7 +909,7 @@
     "losses": 19,
     "r_per_7": 5.1,
     "ra_per_7": 3.42,
-    "sos": 0.76
+    "sos": 0.75
   },
   {
     "rank": 77,
@@ -975,7 +975,7 @@
     "rank": 82,
     "team": "Boise St.",
     "conference": "Mountain West Conference",
-    "raa": 2.36,
+    "raa": 2.35,
     "games_played": 55,
     "wins": 25,
     "losses": 30,
@@ -987,7 +987,7 @@
     "rank": 83,
     "team": "James Madison",
     "conference": "Sun Belt Conference",
-    "raa": 2.33,
+    "raa": 2.32,
     "games_played": 51,
     "wins": 27,
     "losses": 24,
@@ -999,13 +999,13 @@
     "rank": 84,
     "team": "Liberty",
     "conference": "Conference USA",
-    "raa": 2.27,
+    "raa": 2.28,
     "games_played": 54,
     "wins": 27,
     "losses": 27,
     "r_per_7": 4.87,
     "ra_per_7": 5.28,
-    "sos": 2.52
+    "sos": 2.53
   },
   {
     "rank": 85,
@@ -1017,7 +1017,7 @@
     "losses": 24,
     "r_per_7": 5.37,
     "ra_per_7": 4.65,
-    "sos": 1.34
+    "sos": 1.33
   },
   {
     "rank": 86,
@@ -1029,22 +1029,10 @@
     "losses": 26,
     "r_per_7": 4.99,
     "ra_per_7": 5.1,
-    "sos": 2.08
+    "sos": 2.07
   },
   {
     "rank": 87,
-    "team": "UConn",
-    "conference": "Big East Conference",
-    "raa": 2.11,
-    "games_played": 59,
-    "wins": 32,
-    "losses": 27,
-    "r_per_7": 6.25,
-    "ra_per_7": 4.95,
-    "sos": 0.66
-  },
-  {
-    "rank": 88,
     "team": "UIW",
     "conference": "Southland Conference",
     "raa": 2.11,
@@ -1054,6 +1042,18 @@
     "r_per_7": 6.85,
     "ra_per_7": 4.49,
     "sos": -0.42
+  },
+  {
+    "rank": 88,
+    "team": "UConn",
+    "conference": "Big East Conference",
+    "raa": 2.1,
+    "games_played": 59,
+    "wins": 32,
+    "losses": 27,
+    "r_per_7": 6.25,
+    "ra_per_7": 4.95,
+    "sos": 0.65
   },
   {
     "rank": 89,
@@ -1119,7 +1119,7 @@
     "rank": 94,
     "team": "East Carolina",
     "conference": "American Athletic Conference",
-    "raa": 1.8,
+    "raa": 1.81,
     "games_played": 56,
     "wins": 32,
     "losses": 24,
@@ -1143,7 +1143,7 @@
     "rank": 96,
     "team": "UAB",
     "conference": "American Athletic Conference",
-    "raa": 1.72,
+    "raa": 1.73,
     "games_played": 54,
     "wins": 21,
     "losses": 33,
@@ -1155,7 +1155,7 @@
     "rank": 97,
     "team": "Campbell",
     "conference": "Coastal Athletic Association",
-    "raa": 1.69,
+    "raa": 1.7,
     "games_played": 55,
     "wins": 33,
     "losses": 22,
@@ -1167,13 +1167,13 @@
     "rank": 98,
     "team": "BYU",
     "conference": "Big 12 Conference",
-    "raa": 1.67,
+    "raa": 1.66,
     "games_played": 50,
     "wins": 17,
     "losses": 33,
     "r_per_7": 4.83,
     "ra_per_7": 8.09,
-    "sos": 4.78
+    "sos": 4.76
   },
   {
     "rank": 99,
@@ -1185,13 +1185,13 @@
     "losses": 23,
     "r_per_7": 5.67,
     "ra_per_7": 4.08,
-    "sos": -0.09
+    "sos": -0.1
   },
   {
     "rank": 100,
     "team": "Hawaii",
     "conference": "Big West Conference",
-    "raa": 1.62,
+    "raa": 1.63,
     "games_played": 48,
     "wins": 29,
     "losses": 19,
@@ -1203,7 +1203,7 @@
     "rank": 101,
     "team": "Southern Miss.",
     "conference": "Sun Belt Conference",
-    "raa": 1.59,
+    "raa": 1.58,
     "games_played": 57,
     "wins": 33,
     "losses": 24,
@@ -1233,19 +1233,19 @@
     "losses": 25,
     "r_per_7": 4.45,
     "ra_per_7": 4.63,
-    "sos": 1.53
+    "sos": 1.52
   },
   {
     "rank": 104,
     "team": "Maryland",
     "conference": "Big Ten Conference",
-    "raa": 1.49,
+    "raa": 1.5,
     "games_played": 47,
     "wins": 18,
     "losses": 29,
     "r_per_7": 4.09,
     "ra_per_7": 5.3,
-    "sos": 2.55
+    "sos": 2.56
   },
   {
     "rank": 105,
@@ -1257,13 +1257,13 @@
     "losses": 27,
     "r_per_7": 4.89,
     "ra_per_7": 4.7,
-    "sos": 1.15
+    "sos": 1.14
   },
   {
     "rank": 106,
     "team": "Creighton",
     "conference": "Big East Conference",
-    "raa": 1.49,
+    "raa": 1.48,
     "games_played": 57,
     "wins": 30,
     "losses": 27,
@@ -1281,7 +1281,7 @@
     "losses": 29,
     "r_per_7": 5.06,
     "ra_per_7": 4.73,
-    "sos": 1.0
+    "sos": 0.99
   },
   {
     "rank": 108,
@@ -1293,13 +1293,13 @@
     "losses": 23,
     "r_per_7": 7.94,
     "ra_per_7": 6.45,
-    "sos": -0.22
+    "sos": -0.23
   },
   {
     "rank": 109,
     "team": "UNLV",
     "conference": "Mountain West Conference",
-    "raa": 1.41,
+    "raa": 1.4,
     "games_played": 51,
     "wins": 31,
     "losses": 20,
@@ -1311,13 +1311,13 @@
     "rank": 110,
     "team": "Coastal Carolina",
     "conference": "Sun Belt Conference",
-    "raa": 1.39,
+    "raa": 1.38,
     "games_played": 55,
     "wins": 25,
     "losses": 30,
     "r_per_7": 5.48,
     "ra_per_7": 6.77,
-    "sos": 2.52
+    "sos": 2.51
   },
   {
     "rank": 111,
@@ -1335,11 +1335,11 @@
     "rank": 112,
     "team": "North Dakota St.",
     "conference": "Summit League",
-    "raa": 1.37,
+    "raa": 1.35,
     "games_played": 50,
     "wins": 27,
     "losses": 23,
-    "r_per_7": 6.12,
+    "r_per_7": 6.1,
     "ra_per_7": 5.13,
     "sos": 0.23
   },
@@ -1347,40 +1347,28 @@
     "rank": 113,
     "team": "Houston",
     "conference": "Big 12 Conference",
-    "raa": 1.35,
+    "raa": 1.33,
     "games_played": 51,
     "wins": 20,
     "losses": 31,
     "r_per_7": 5.52,
     "ra_per_7": 8.04,
-    "sos": 3.72
+    "sos": 3.7
   },
   {
     "rank": 114,
     "team": "California",
     "conference": "Atlantic Coast Conference",
-    "raa": 1.31,
+    "raa": 1.33,
     "games_played": 52,
     "wins": 15,
     "losses": 37,
     "r_per_7": 4.96,
     "ra_per_7": 8.04,
-    "sos": 4.23
+    "sos": 4.25
   },
   {
     "rank": 115,
-    "team": "Ga. Southern",
-    "conference": "Sun Belt Conference",
-    "raa": 1.28,
-    "games_played": 53,
-    "wins": 24,
-    "losses": 29,
-    "r_per_7": 4.25,
-    "ra_per_7": 4.77,
-    "sos": 1.63
-  },
-  {
-    "rank": 116,
     "team": "Lamar University",
     "conference": "Southland Conference",
     "raa": 1.27,
@@ -1390,6 +1378,18 @@
     "r_per_7": 5.89,
     "ra_per_7": 4.93,
     "sos": 0.15
+  },
+  {
+    "rank": 116,
+    "team": "Ga. Southern",
+    "conference": "Sun Belt Conference",
+    "raa": 1.27,
+    "games_played": 53,
+    "wins": 24,
+    "losses": 29,
+    "r_per_7": 4.25,
+    "ra_per_7": 4.77,
+    "sos": 1.62
   },
   {
     "rank": 117,
@@ -1473,25 +1473,25 @@
     "losses": 36,
     "r_per_7": 2.97,
     "ra_per_7": 5.3,
-    "sos": 3.32
+    "sos": 3.31
   },
   {
     "rank": 124,
     "team": "Georgia St.",
     "conference": "Sun Belt Conference",
-    "raa": 1.14,
+    "raa": 1.13,
     "games_played": 56,
     "wins": 25,
     "losses": 31,
     "r_per_7": 4.8,
     "ra_per_7": 4.44,
-    "sos": 0.62
+    "sos": 0.61
   },
   {
     "rank": 125,
     "team": "Austin Peay",
     "conference": "ASUN Conference",
-    "raa": 1.13,
+    "raa": 1.12,
     "games_played": 54,
     "wins": 30,
     "losses": 24,
@@ -1503,7 +1503,7 @@
     "rank": 126,
     "team": "Long Beach St.",
     "conference": "Big West Conference",
-    "raa": 1.01,
+    "raa": 1.0,
     "games_played": 50,
     "wins": 28,
     "losses": 22,
@@ -1527,7 +1527,7 @@
     "rank": 128,
     "team": "Utah Valley",
     "conference": "Western Athletic Conference",
-    "raa": 0.92,
+    "raa": 0.91,
     "games_played": 51,
     "wins": 30,
     "losses": 21,
@@ -1557,7 +1557,7 @@
     "losses": 34,
     "r_per_7": 4.16,
     "ra_per_7": 6.81,
-    "sos": 3.33
+    "sos": 3.34
   },
   {
     "rank": 131,
@@ -1581,7 +1581,7 @@
     "losses": 32,
     "r_per_7": 5.93,
     "ra_per_7": 6.1,
-    "sos": 0.8
+    "sos": 0.79
   },
   {
     "rank": 133,
@@ -1645,18 +1645,6 @@
   },
   {
     "rank": 138,
-    "team": "Central Mich.",
-    "conference": "Mid-American Conference",
-    "raa": 0.47,
-    "games_played": 47,
-    "wins": 24,
-    "losses": 23,
-    "r_per_7": 5.78,
-    "ra_per_7": 5.36,
-    "sos": -0.1
-  },
-  {
-    "rank": 139,
     "team": "Wofford",
     "conference": "Southern Conference",
     "raa": 0.47,
@@ -1668,6 +1656,18 @@
     "sos": -1.63
   },
   {
+    "rank": 139,
+    "team": "Central Mich.",
+    "conference": "Mid-American Conference",
+    "raa": 0.47,
+    "games_played": 47,
+    "wins": 24,
+    "losses": 23,
+    "r_per_7": 5.78,
+    "ra_per_7": 5.36,
+    "sos": -0.1
+  },
+  {
     "rank": 140,
     "team": "Providence",
     "conference": "Big East Conference",
@@ -1677,7 +1677,7 @@
     "losses": 18,
     "r_per_7": 6.12,
     "ra_per_7": 5.34,
-    "sos": -0.47
+    "sos": -0.48
   },
   {
     "rank": 141,
@@ -1695,13 +1695,13 @@
     "rank": 142,
     "team": "Boston College",
     "conference": "Atlantic Coast Conference",
-    "raa": 0.29,
+    "raa": 0.31,
     "games_played": 51,
     "wins": 13,
     "losses": 38,
     "r_per_7": 4.49,
     "ra_per_7": 7.5,
-    "sos": 3.15
+    "sos": 3.17
   },
   {
     "rank": 143,
@@ -1731,28 +1731,16 @@
     "rank": 145,
     "team": "UNCW",
     "conference": "Coastal Athletic Association",
-    "raa": 0.15,
+    "raa": 0.16,
     "games_played": 48,
     "wins": 30,
     "losses": 18,
     "r_per_7": 4.7,
     "ra_per_7": 3.34,
-    "sos": -1.37
+    "sos": -1.36
   },
   {
     "rank": 146,
-    "team": "UTSA",
-    "conference": "American Athletic Conference",
-    "raa": 0.14,
-    "games_played": 56,
-    "wins": 24,
-    "losses": 32,
-    "r_per_7": 4.21,
-    "ra_per_7": 5.68,
-    "sos": 1.45
-  },
-  {
-    "rank": 147,
     "team": "Missouri St.",
     "conference": "Conference USA",
     "raa": 0.14,
@@ -1764,10 +1752,22 @@
     "sos": 0.94
   },
   {
+    "rank": 147,
+    "team": "UTSA",
+    "conference": "American Athletic Conference",
+    "raa": 0.14,
+    "games_played": 56,
+    "wins": 24,
+    "losses": 32,
+    "r_per_7": 4.21,
+    "ra_per_7": 5.68,
+    "sos": 1.45
+  },
+  {
     "rank": 148,
     "team": "Pittsburgh",
     "conference": "Atlantic Coast Conference",
-    "raa": 0.12,
+    "raa": 0.13,
     "games_played": 52,
     "wins": 25,
     "losses": 27,
@@ -1797,19 +1797,19 @@
     "losses": 33,
     "r_per_7": 3.88,
     "ra_per_7": 5.81,
-    "sos": 1.82
+    "sos": 1.81
   },
   {
     "rank": 151,
     "team": "Army West Point",
     "conference": "Patriot League",
-    "raa": 0.03,
+    "raa": 0.02,
     "games_played": 56,
     "wins": 32,
     "losses": 24,
     "r_per_7": 5.31,
     "ra_per_7": 3.9,
-    "sos": -1.54
+    "sos": -1.55
   },
   {
     "rank": 152,
@@ -1885,18 +1885,6 @@
   },
   {
     "rank": 158,
-    "team": "Southern Utah",
-    "conference": "Western Athletic Conference",
-    "raa": -0.18,
-    "games_played": 50,
-    "wins": 20,
-    "losses": 30,
-    "r_per_7": 4.43,
-    "ra_per_7": 5.79,
-    "sos": 1.02
-  },
-  {
-    "rank": 159,
     "team": "Pacific",
     "conference": "West Coast Conference",
     "raa": -0.19,
@@ -1908,6 +1896,18 @@
     "sos": 1.18
   },
   {
+    "rank": 159,
+    "team": "Southern Utah",
+    "conference": "Western Athletic Conference",
+    "raa": -0.19,
+    "games_played": 50,
+    "wins": 20,
+    "losses": 30,
+    "r_per_7": 4.43,
+    "ra_per_7": 5.79,
+    "sos": 1.01
+  },
+  {
     "rank": 160,
     "team": "St. John's",
     "conference": "Big East Conference",
@@ -1917,7 +1917,7 @@
     "losses": 23,
     "r_per_7": 5.0,
     "ra_per_7": 4.31,
-    "sos": -1.15
+    "sos": -1.16
   },
   {
     "rank": 161,
@@ -1959,7 +1959,7 @@
     "rank": 164,
     "team": "Eastern Ill.",
     "conference": "Ohio Valley Conference",
-    "raa": -0.43,
+    "raa": -0.44,
     "games_played": 56,
     "wins": 34,
     "losses": 22,
@@ -1977,7 +1977,7 @@
     "losses": 30,
     "r_per_7": 3.75,
     "ra_per_7": 5.26,
-    "sos": 0.92
+    "sos": 0.91
   },
   {
     "rank": 166,
@@ -1989,7 +1989,7 @@
     "losses": 25,
     "r_per_7": 5.27,
     "ra_per_7": 6.61,
-    "sos": 0.53
+    "sos": 0.52
   },
   {
     "rank": 167,
@@ -2019,7 +2019,7 @@
     "rank": 169,
     "team": "Syracuse",
     "conference": "Atlantic Coast Conference",
-    "raa": -0.81,
+    "raa": -0.8,
     "games_played": 43,
     "wins": 17,
     "losses": 26,
@@ -2049,7 +2049,7 @@
     "losses": 21,
     "r_per_7": 4.91,
     "ra_per_7": 4.38,
-    "sos": -1.57
+    "sos": -1.58
   },
   {
     "rank": 172,
@@ -2067,7 +2067,7 @@
     "rank": 173,
     "team": "UT Martin",
     "conference": "Ohio Valley Conference",
-    "raa": -0.97,
+    "raa": -0.96,
     "games_played": 52,
     "wins": 33,
     "losses": 19,
@@ -2133,7 +2133,7 @@
     "losses": 27,
     "r_per_7": 5.34,
     "ra_per_7": 4.97,
-    "sos": -1.68
+    "sos": -1.69
   },
   {
     "rank": 179,
@@ -2145,7 +2145,7 @@
     "losses": 22,
     "r_per_7": 5.45,
     "ra_per_7": 4.98,
-    "sos": -1.86
+    "sos": -1.87
   },
   {
     "rank": 180,
@@ -2175,7 +2175,7 @@
     "rank": 182,
     "team": "Memphis",
     "conference": "American Athletic Conference",
-    "raa": -1.34,
+    "raa": -1.33,
     "games_played": 57,
     "wins": 18,
     "losses": 39,
@@ -2235,7 +2235,7 @@
     "rank": 187,
     "team": "Indiana St.",
     "conference": "Missouri Valley Conference",
-    "raa": -1.54,
+    "raa": -1.53,
     "games_played": 50,
     "wins": 22,
     "losses": 28,
@@ -2283,7 +2283,7 @@
     "rank": 191,
     "team": "Buffalo",
     "conference": "Mid-American Conference",
-    "raa": -1.6,
+    "raa": -1.59,
     "games_played": 56,
     "wins": 24,
     "losses": 32,
@@ -2295,13 +2295,13 @@
     "rank": 192,
     "team": "Saint Louis",
     "conference": "Atlantic 10 Conference",
-    "raa": -1.62,
+    "raa": -1.61,
     "games_played": 48,
     "wins": 22,
     "losses": 26,
     "r_per_7": 4.09,
     "ra_per_7": 4.24,
-    "sos": -1.62
+    "sos": -1.63
   },
   {
     "rank": 193,
@@ -2319,7 +2319,7 @@
     "rank": 194,
     "team": "Dayton",
     "conference": "Atlantic 10 Conference",
-    "raa": -1.63,
+    "raa": -1.62,
     "games_played": 48,
     "wins": 25,
     "losses": 23,
@@ -2341,6 +2341,18 @@
   },
   {
     "rank": 196,
+    "team": "Kansas City",
+    "conference": "Summit League",
+    "raa": -1.67,
+    "games_played": 48,
+    "wins": 16,
+    "losses": 32,
+    "r_per_7": 3.57,
+    "ra_per_7": 6.18,
+    "sos": 0.78
+  },
+  {
+    "rank": 197,
     "team": "Gardner-Webb",
     "conference": "Big South Conference",
     "raa": -1.69,
@@ -2352,7 +2364,7 @@
     "sos": -2.14
   },
   {
-    "rank": 197,
+    "rank": 198,
     "team": "Georgetown",
     "conference": "Big East Conference",
     "raa": -1.69,
@@ -2362,18 +2374,6 @@
     "r_per_7": 4.27,
     "ra_per_7": 4.93,
     "sos": -1.19
-  },
-  {
-    "rank": 198,
-    "team": "Kansas City",
-    "conference": "Summit League",
-    "raa": -1.69,
-    "games_played": 48,
-    "wins": 16,
-    "losses": 32,
-    "r_per_7": 3.57,
-    "ra_per_7": 6.2,
-    "sos": 0.78
   },
   {
     "rank": 199,
@@ -2433,7 +2433,7 @@
     "losses": 30,
     "r_per_7": 4.45,
     "ra_per_7": 5.55,
-    "sos": -0.98
+    "sos": -0.99
   },
   {
     "rank": 204,
@@ -2509,18 +2509,6 @@
   },
   {
     "rank": 210,
-    "team": "Drake",
-    "conference": "Missouri Valley Conference",
-    "raa": -2.14,
-    "games_played": 51,
-    "wins": 13,
-    "losses": 38,
-    "r_per_7": 4.07,
-    "ra_per_7": 6.64,
-    "sos": 0.27
-  },
-  {
-    "rank": 211,
     "team": "DePaul",
     "conference": "Big East Conference",
     "raa": -2.14,
@@ -2529,7 +2517,19 @@
     "losses": 30,
     "r_per_7": 4.31,
     "ra_per_7": 6.23,
-    "sos": -0.37
+    "sos": -0.38
+  },
+  {
+    "rank": 211,
+    "team": "Drake",
+    "conference": "Missouri Valley Conference",
+    "raa": -2.15,
+    "games_played": 51,
+    "wins": 13,
+    "losses": 38,
+    "r_per_7": 4.07,
+    "ra_per_7": 6.64,
+    "sos": 0.26
   },
   {
     "rank": 212,
@@ -2565,7 +2565,7 @@
     "losses": 28,
     "r_per_7": 4.57,
     "ra_per_7": 4.82,
-    "sos": -2.12
+    "sos": -2.13
   },
   {
     "rank": 215,
@@ -2625,7 +2625,7 @@
     "losses": 23,
     "r_per_7": 4.63,
     "ra_per_7": 5.87,
-    "sos": -1.28
+    "sos": -1.29
   },
   {
     "rank": 220,
@@ -2697,7 +2697,7 @@
     "losses": 28,
     "r_per_7": 4.52,
     "ra_per_7": 5.5,
-    "sos": -1.84
+    "sos": -1.85
   },
   {
     "rank": 226,
@@ -2709,19 +2709,19 @@
     "losses": 30,
     "r_per_7": 4.5,
     "ra_per_7": 6.45,
-    "sos": -0.89
+    "sos": -0.9
   },
   {
     "rank": 227,
     "team": "Elon",
     "conference": "Coastal Athletic Association",
-    "raa": -2.76,
+    "raa": -2.75,
     "games_played": 50,
     "wins": 18,
     "losses": 32,
     "r_per_7": 3.87,
     "ra_per_7": 6.26,
-    "sos": -0.52
+    "sos": -0.51
   },
   {
     "rank": 228,
@@ -2799,7 +2799,7 @@
     "rank": 234,
     "team": "West Ga.",
     "conference": "ASUN Conference",
-    "raa": -2.86,
+    "raa": -2.87,
     "games_played": 54,
     "wins": 14,
     "losses": 40,
@@ -2823,7 +2823,7 @@
     "rank": 236,
     "team": "Abilene Christian",
     "conference": "Western Athletic Conference",
-    "raa": -3.01,
+    "raa": -3.02,
     "games_played": 47,
     "wins": 7,
     "losses": 40,
@@ -2913,7 +2913,7 @@
     "losses": 14,
     "r_per_7": 5.74,
     "ra_per_7": 4.86,
-    "sos": -4.31
+    "sos": -4.32
   },
   {
     "rank": 244,
@@ -3117,7 +3117,7 @@
     "losses": 36,
     "r_per_7": 2.64,
     "ra_per_7": 7.23,
-    "sos": 0.2
+    "sos": 0.19
   },
   {
     "rank": 261,
@@ -3145,27 +3145,27 @@
   },
   {
     "rank": 263,
-    "team": "Lafayette",
-    "conference": "Patriot League",
-    "raa": -4.46,
-    "games_played": 51,
-    "wins": 16,
-    "losses": 35,
-    "r_per_7": 4.14,
-    "ra_per_7": 6.51,
-    "sos": -2.25
-  },
-  {
-    "rank": 264,
     "team": "CSU Bakersfield",
     "conference": "Big West Conference",
-    "raa": -4.47,
+    "raa": -4.46,
     "games_played": 50,
     "wins": 10,
     "losses": 40,
     "r_per_7": 3.18,
     "ra_per_7": 8.32,
-    "sos": 0.51
+    "sos": 0.52
+  },
+  {
+    "rank": 264,
+    "team": "Lafayette",
+    "conference": "Patriot League",
+    "raa": -4.47,
+    "games_played": 51,
+    "wins": 16,
+    "losses": 35,
+    "r_per_7": 4.14,
+    "ra_per_7": 6.51,
+    "sos": -2.26
   },
   {
     "rank": 265,
@@ -3183,13 +3183,13 @@
     "rank": 266,
     "team": "Canisius",
     "conference": "Metro Atlantic Athletic Conference",
-    "raa": -4.53,
+    "raa": -4.54,
     "games_played": 42,
     "wins": 16,
     "losses": 26,
     "r_per_7": 4.08,
     "ra_per_7": 5.65,
-    "sos": -3.12
+    "sos": -3.13
   },
   {
     "rank": 267,
@@ -3285,7 +3285,7 @@
     "losses": 35,
     "r_per_7": 4.39,
     "ra_per_7": 7.28,
-    "sos": -2.6
+    "sos": -2.61
   },
   {
     "rank": 275,
@@ -3315,7 +3315,7 @@
     "rank": 277,
     "team": "Morehead St.",
     "conference": "Ohio Valley Conference",
-    "raa": -5.49,
+    "raa": -5.48,
     "games_played": 45,
     "wins": 7,
     "losses": 38,
@@ -3327,7 +3327,7 @@
     "rank": 278,
     "team": "Jackson St.",
     "conference": "Southwestern Athletic Conference",
-    "raa": -5.59,
+    "raa": -5.6,
     "games_played": 40,
     "wins": 20,
     "losses": 20,
@@ -3363,7 +3363,7 @@
     "rank": 281,
     "team": "Bucknell",
     "conference": "Patriot League",
-    "raa": -6.13,
+    "raa": -6.14,
     "games_played": 45,
     "wins": 9,
     "losses": 35,
@@ -3375,13 +3375,13 @@
     "rank": 282,
     "team": "Merrimack",
     "conference": "Metro Atlantic Athletic Conference",
-    "raa": -6.37,
+    "raa": -6.38,
     "games_played": 41,
     "wins": 12,
     "losses": 29,
     "r_per_7": 3.34,
     "ra_per_7": 6.2,
-    "sos": -3.67
+    "sos": -3.68
   },
   {
     "rank": 283,
@@ -3423,7 +3423,7 @@
     "rank": 286,
     "team": "St. Bonaventure",
     "conference": "Atlantic 10 Conference",
-    "raa": -6.68,
+    "raa": -6.69,
     "games_played": 52,
     "wins": 9,
     "losses": 43,
@@ -3471,13 +3471,13 @@
     "rank": 290,
     "team": "Holy Cross",
     "conference": "Patriot League",
-    "raa": -7.28,
+    "raa": -7.29,
     "games_played": 40,
     "wins": 10,
     "losses": 30,
     "r_per_7": 3.16,
     "ra_per_7": 7.46,
-    "sos": -3.14
+    "sos": -3.15
   },
   {
     "rank": 291,
@@ -3495,7 +3495,7 @@
     "rank": 292,
     "team": "Hampton",
     "conference": "Mid-Eastern Athletic Conference",
-    "raa": -7.52,
+    "raa": -7.51,
     "games_played": 43,
     "wins": 10,
     "losses": 33,
@@ -3507,13 +3507,13 @@
     "rank": 293,
     "team": "Stonehill",
     "conference": "Northeast Conference",
-    "raa": -7.53,
+    "raa": -7.54,
     "games_played": 50,
     "wins": 13,
     "losses": 37,
     "r_per_7": 4.05,
     "ra_per_7": 8.27,
-    "sos": -3.46
+    "sos": -3.47
   },
   {
     "rank": 294,
@@ -3531,13 +3531,13 @@
     "rank": 295,
     "team": "New Haven",
     "conference": "Northeast Conference",
-    "raa": -8.09,
+    "raa": -8.1,
     "games_played": 45,
     "wins": 10,
     "losses": 35,
     "r_per_7": 2.91,
     "ra_per_7": 6.56,
-    "sos": -4.6
+    "sos": -4.61
   },
   {
     "rank": 296,
@@ -3561,7 +3561,7 @@
     "losses": 24,
     "r_per_7": 5.1,
     "ra_per_7": 8.07,
-    "sos": -5.53
+    "sos": -5.54
   },
   {
     "rank": 298,
@@ -3573,7 +3573,7 @@
     "losses": 31,
     "r_per_7": 4.19,
     "ra_per_7": 7.77,
-    "sos": -4.94
+    "sos": -4.95
   },
   {
     "rank": 299,
@@ -3591,7 +3591,7 @@
     "rank": 300,
     "team": "Saint Peter's",
     "conference": "Metro Atlantic Athletic Conference",
-    "raa": -8.41,
+    "raa": -8.42,
     "games_played": 51,
     "wins": 7,
     "losses": 44,
@@ -3681,6 +3681,6 @@
     "losses": 35,
     "r_per_7": 3.05,
     "ra_per_7": 13.55,
-    "sos": -6.18
+    "sos": -6.19
   }
 ]

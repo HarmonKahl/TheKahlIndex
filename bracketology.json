@@ -39,7 +39,7 @@
                 "conference": "Atlantic Coast Conference",
                 "record": "34-22",
                 "overall_rank": 33,
-                "raa": 5.64,
+                "raa": 5.66,
                 "bid_type": "AL"
               },
               {
@@ -73,20 +73,20 @@
               {
                 "regional_seed": 5,
                 "overall_seed": 17,
-                "team": "Oregon",
-                "conference": "Big Ten Conference",
-                "record": "41-13",
+                "team": "Duke",
+                "conference": "Atlantic Coast Conference",
+                "record": "45-17",
                 "overall_rank": 17,
-                "raa": 7.87,
+                "raa": 7.92,
                 "bid_type": "AL"
               },
               {
                 "regional_seed": "\u2014",
-                "overall_seed": 34,
-                "team": "Virginia",
-                "conference": "Atlantic Coast Conference",
-                "record": "40-14",
-                "overall_rank": 34,
+                "overall_seed": 35,
+                "team": "Michigan",
+                "conference": "Big Ten Conference",
+                "record": "36-21",
+                "overall_rank": 35,
                 "raa": 5.57,
                 "bid_type": "AL"
               },
@@ -118,7 +118,7 @@
                 "conference": "Southeastern Conference",
                 "record": "40-20",
                 "overall_rank": 9,
-                "raa": 9.49,
+                "raa": 9.5,
                 "bid_type": "AL"
               },
               {
@@ -128,17 +128,17 @@
                 "conference": "Atlantic Coast Conference",
                 "record": "37-15",
                 "overall_rank": 24,
-                "raa": 7.06,
+                "raa": 7.07,
                 "bid_type": "AL"
               },
               {
                 "regional_seed": "\u2014",
-                "overall_seed": 35,
-                "team": "Michigan",
-                "conference": "Big Ten Conference",
-                "record": "36-21",
-                "overall_rank": 35,
-                "raa": 5.57,
+                "overall_seed": 36,
+                "team": "Utah",
+                "conference": "Big 12 Conference",
+                "record": "35-20",
+                "overall_rank": 36,
+                "raa": 5.42,
                 "bid_type": "AL"
               },
               {
@@ -147,8 +147,8 @@
                 "team": "UConn",
                 "conference": "Big East Conference",
                 "record": "32-27",
-                "overall_rank": 87,
-                "raa": 2.11,
+                "overall_rank": 88,
+                "raa": 2.1,
                 "bid_type": "AQ"
               }
             ]
@@ -181,12 +181,12 @@
               },
               {
                 "regional_seed": "\u2014",
-                "overall_seed": 36,
-                "team": "Utah",
-                "conference": "Big 12 Conference",
-                "record": "35-20",
-                "overall_rank": 36,
-                "raa": 5.43,
+                "overall_seed": 34,
+                "team": "Virginia",
+                "conference": "Atlantic Coast Conference",
+                "record": "40-14",
+                "overall_rank": 34,
+                "raa": 5.59,
                 "bid_type": "AL"
               },
               {
@@ -223,7 +223,7 @@
                 "conference": "Big 12 Conference",
                 "record": "60-9",
                 "overall_rank": 3,
-                "raa": 11.89,
+                "raa": 11.88,
                 "bid_type": "AQ"
               },
               {
@@ -233,7 +233,7 @@
                 "conference": "Atlantic Coast Conference",
                 "record": "32-28",
                 "overall_rank": 30,
-                "raa": 5.84,
+                "raa": 5.86,
                 "bid_type": "AL"
               },
               {
@@ -243,7 +243,7 @@
                 "conference": "Southeastern Conference",
                 "record": "26-27",
                 "overall_rank": 38,
-                "raa": 5.22,
+                "raa": 5.23,
                 "bid_type": "AL"
               },
               {
@@ -271,17 +271,17 @@
                 "conference": "Atlantic Coast Conference",
                 "record": "47-11",
                 "overall_rank": 14,
-                "raa": 8.23,
+                "raa": 8.25,
                 "bid_type": "AL"
               },
               {
                 "regional_seed": 5,
                 "overall_seed": 19,
-                "team": "Duke",
-                "conference": "Atlantic Coast Conference",
-                "record": "42-17",
+                "team": "Mississippi St.",
+                "conference": "Southeastern Conference",
+                "record": "43-20",
                 "overall_rank": 19,
-                "raa": 7.67,
+                "raa": 7.83,
                 "bid_type": "AL"
               },
               {
@@ -301,7 +301,7 @@
                 "conference": "Coastal Athletic Association",
                 "record": "33-22",
                 "overall_rank": 97,
-                "raa": 1.69,
+                "raa": 1.7,
                 "bid_type": "AQ"
               }
             ]
@@ -322,7 +322,7 @@
                 "conference": "Southeastern Conference",
                 "record": "49-11",
                 "overall_rank": 11,
-                "raa": 9.12,
+                "raa": 9.13,
                 "bid_type": "AL"
               },
               {
@@ -332,7 +332,7 @@
                 "conference": "Southeastern Conference",
                 "record": "32-28",
                 "overall_rank": 22,
-                "raa": 7.24,
+                "raa": 7.25,
                 "bid_type": "AL"
               },
               {
@@ -342,7 +342,7 @@
                 "conference": "Atlantic Coast Conference",
                 "record": "32-18",
                 "overall_rank": 37,
-                "raa": 5.28,
+                "raa": 5.3,
                 "bid_type": "AL"
               },
               {
@@ -380,7 +380,7 @@
                 "conference": "Big Ten Conference",
                 "record": "29-21",
                 "overall_rank": 27,
-                "raa": 6.23,
+                "raa": 6.24,
                 "bid_type": "AL"
               },
               {
@@ -427,7 +427,7 @@
                 "conference": "Southeastern Conference",
                 "record": "46-12",
                 "overall_rank": 4,
-                "raa": 11.55,
+                "raa": 11.56,
                 "bid_type": "AL"
               },
               {
@@ -447,7 +447,7 @@
                 "conference": "Big Ten Conference",
                 "record": "33-20",
                 "overall_rank": 40,
-                "raa": 5.2,
+                "raa": 5.21,
                 "bid_type": "AL"
               },
               {
@@ -485,7 +485,7 @@
                 "conference": "Big 12 Conference",
                 "record": "44-17",
                 "overall_rank": 20,
-                "raa": 7.66,
+                "raa": 7.65,
                 "bid_type": "AL"
               },
               {
@@ -641,7 +641,7 @@
                 "conference": "Mountain West Conference",
                 "record": "51-9",
                 "overall_rank": 31,
-                "raa": 5.71,
+                "raa": 5.7,
                 "bid_type": "AQ"
               },
               {
@@ -649,9 +649,9 @@
                 "overall_seed": 45,
                 "team": "Boston U.",
                 "conference": "Patriot League",
-                "record": "45-15",
+                "record": "45-16",
                 "overall_rank": 58,
-                "raa": 3.61,
+                "raa": 3.57,
                 "bid_type": "AQ"
               },
               {
@@ -677,19 +677,19 @@
                 "overall_seed": 15,
                 "team": "Arizona",
                 "conference": "Big 12 Conference",
-                "record": "37-18",
+                "record": "37-20",
                 "overall_rank": 15,
-                "raa": 8.15,
+                "raa": 7.99,
                 "bid_type": "AL"
               },
               {
                 "regional_seed": 5,
                 "overall_seed": 18,
-                "team": "Mississippi St.",
-                "conference": "Southeastern Conference",
-                "record": "43-20",
+                "team": "Oregon",
+                "conference": "Big Ten Conference",
+                "record": "41-13",
                 "overall_rank": 18,
-                "raa": 7.83,
+                "raa": 7.88,
                 "bid_type": "AL"
               },
               {
@@ -730,7 +730,7 @@
                 "conference": "Southeastern Conference",
                 "record": "37-18",
                 "overall_rank": 10,
-                "raa": 9.19,
+                "raa": 9.2,
                 "bid_type": "AL"
               },
               {
@@ -740,7 +740,7 @@
                 "conference": "Big Ten Conference",
                 "record": "37-19",
                 "overall_rank": 23,
-                "raa": 7.18,
+                "raa": 7.19,
                 "bid_type": "AL"
               },
               {
@@ -778,7 +778,7 @@
                 "conference": "Southeastern Conference",
                 "record": "55-8",
                 "overall_rank": 7,
-                "raa": 10.33,
+                "raa": 10.34,
                 "bid_type": "AL"
               },
               {
@@ -786,9 +786,9 @@
                 "overall_seed": 26,
                 "team": "Ole Miss",
                 "conference": "Southeastern Conference",
-                "record": "35-25",
+                "record": "36-25",
                 "overall_rank": 26,
-                "raa": 6.53,
+                "raa": 6.57,
                 "bid_type": "AL"
               },
               {
@@ -823,23 +823,23 @@
       "conference": "Big 12 Conference",
       "rank": 36,
       "record": "35-20",
-      "raa": 5.43,
-      "sos": 2.85
+      "raa": 5.42,
+      "sos": 2.84
     },
     {
       "team": "North Carolina",
       "conference": "Atlantic Coast Conference",
       "rank": 37,
       "record": "32-18",
-      "raa": 5.28,
-      "sos": 2.39
+      "raa": 5.3,
+      "sos": 2.41
     },
     {
       "team": "Auburn",
       "conference": "Southeastern Conference",
       "rank": 38,
       "record": "26-27",
-      "raa": 5.22,
+      "raa": 5.23,
       "sos": 5.39
     },
     {
@@ -847,8 +847,8 @@
       "conference": "Big Ten Conference",
       "rank": 40,
       "record": "33-20",
-      "raa": 5.2,
-      "sos": 2.25
+      "raa": 5.21,
+      "sos": 2.26
     }
   ],
   "first_four_out": [
@@ -857,7 +857,7 @@
       "conference": "Atlantic Coast Conference",
       "rank": 41,
       "record": "44-13",
-      "raa": 5.14,
+      "raa": 5.15,
       "sos": 1.79
     },
     {
@@ -866,7 +866,7 @@
       "rank": 42,
       "record": "37-19",
       "raa": 5.0,
-      "sos": 2.12
+      "sos": 2.11
     },
     {
       "team": "Purdue",
@@ -891,24 +891,24 @@
       "conference": "Big 12 Conference",
       "rank": 46,
       "record": "30-28",
-      "raa": 4.53,
-      "sos": 4.51
+      "raa": 4.52,
+      "sos": 4.5
     },
     {
       "team": "Iowa St.",
       "conference": "Big 12 Conference",
       "rank": 49,
       "record": "32-23",
-      "raa": 4.28,
-      "sos": 3.08
+      "raa": 4.27,
+      "sos": 3.07
     },
     {
       "team": "Ohio St.",
       "conference": "Big Ten Conference",
       "rank": 51,
       "record": "26-27",
-      "raa": 4.23,
-      "sos": 3.44
+      "raa": 4.24,
+      "sos": 3.45
     },
     {
       "team": "Louisiana",
@@ -916,7 +916,7 @@
       "rank": 52,
       "record": "29-26",
       "raa": 4.07,
-      "sos": 2.99
+      "sos": 2.98
     }
   ]
 }

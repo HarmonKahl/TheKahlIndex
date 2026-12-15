@@ -1,0 +1,312 @@
+[
+  {
+    "conference": "Southeastern Conference",
+    "avg_raa": 8.65,
+    "team_count": 15,
+    "best_team": "Oklahoma",
+    "best_team_raa": 13.12,
+    "top25_teams": 11,
+    "projected_tourney_teams": 14,
+    "rank": 1
+  },
+  {
+    "conference": "Big 12 Conference",
+    "avg_raa": 6.0,
+    "team_count": 11,
+    "best_team": "Texas Tech",
+    "best_team_raa": 11.88,
+    "top25_teams": 5,
+    "projected_tourney_teams": 7,
+    "rank": 2
+  },
+  {
+    "conference": "Big Ten Conference",
+    "avg_raa": 4.98,
+    "team_count": 17,
+    "best_team": "UCLA",
+    "best_team_raa": 12.33,
+    "top25_teams": 5,
+    "projected_tourney_teams": 8,
+    "rank": 3
+  },
+  {
+    "conference": "Atlantic Coast Conference",
+    "avg_raa": 4.47,
+    "team_count": 15,
+    "best_team": "Florida St.",
+    "best_team_raa": 9.01,
+    "top25_teams": 4,
+    "projected_tourney_teams": 8,
+    "rank": 4
+  },
+  {
+    "conference": "Sun Belt Conference",
+    "avg_raa": 2.6,
+    "team_count": 12,
+    "best_team": "Texas St.",
+    "best_team_raa": 4.48,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 5
+  },
+  {
+    "conference": "American Athletic Conference",
+    "avg_raa": 2.22,
+    "team_count": 10,
+    "best_team": "Wichita St.",
+    "best_team_raa": 4.68,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 6
+  },
+  {
+    "conference": "Mountain West Conference",
+    "avg_raa": 1.96,
+    "team_count": 10,
+    "best_team": "Grand Canyon",
+    "best_team_raa": 5.7,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 7
+  },
+  {
+    "conference": "Conference USA",
+    "avg_raa": 1.51,
+    "team_count": 10,
+    "best_team": "Jacksonville St.",
+    "best_team_raa": 4.45,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 8
+  },
+  {
+    "conference": "West Coast Conference",
+    "avg_raa": 1.33,
+    "team_count": 7,
+    "best_team": "Saint Mary's",
+    "best_team_raa": 3.37,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 9
+  },
+  {
+    "conference": "Summit League",
+    "avg_raa": 1.28,
+    "team_count": 7,
+    "best_team": "Omaha",
+    "best_team_raa": 6.02,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 10
+  },
+  {
+    "conference": "Southland Conference",
+    "avg_raa": 0.01,
+    "team_count": 10,
+    "best_team": "Southeastern Louisiana",
+    "best_team_raa": 5.21,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 11
+  },
+  {
+    "conference": "Western Athletic Conference",
+    "avg_raa": -0.16,
+    "team_count": 7,
+    "best_team": "California Baptist",
+    "best_team_raa": 2.68,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 12
+  },
+  {
+    "conference": "Mid-American Conference",
+    "avg_raa": -0.2,
+    "team_count": 12,
+    "best_team": "Miami (OH)",
+    "best_team_raa": 2.66,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 13
+  },
+  {
+    "conference": "ASUN Conference",
+    "avg_raa": -0.21,
+    "team_count": 13,
+    "best_team": "Central Ark.",
+    "best_team_raa": 2.88,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 14
+  },
+  {
+    "conference": "Big Sky Conference",
+    "avg_raa": -0.36,
+    "team_count": 6,
+    "best_team": "Idaho St.",
+    "best_team_raa": 2.06,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 15
+  },
+  {
+    "conference": "Big West Conference",
+    "avg_raa": -0.43,
+    "team_count": 10,
+    "best_team": "Cal.",
+    "best_team_raa": 4.24,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 16
+  },
+  {
+    "conference": "Big East Conference",
+    "avg_raa": -0.62,
+    "team_count": 9,
+    "best_team": "UConn",
+    "best_team_raa": 2.1,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 17
+  },
+  {
+    "conference": "Missouri Valley Conference",
+    "avg_raa": -0.67,
+    "team_count": 11,
+    "best_team": "Belmont",
+    "best_team_raa": 3.22,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 18
+  },
+  {
+    "conference": "Southern Conference",
+    "avg_raa": -1.04,
+    "team_count": 8,
+    "best_team": "UNC Greensboro",
+    "best_team_raa": 2.03,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 19
+  },
+  {
+    "conference": "Big South Conference",
+    "avg_raa": -1.93,
+    "team_count": 7,
+    "best_team": "USC Upstate",
+    "best_team_raa": 0.16,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 20
+  },
+  {
+    "conference": "Coastal Athletic Association",
+    "avg_raa": -2.1,
+    "team_count": 11,
+    "best_team": "Campbell",
+    "best_team_raa": 1.7,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 21
+  },
+  {
+    "conference": "Ivy League",
+    "avg_raa": -2.15,
+    "team_count": 8,
+    "best_team": "Princeton",
+    "best_team_raa": 0.98,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 22
+  },
+  {
+    "conference": "Atlantic 10 Conference",
+    "avg_raa": -2.36,
+    "team_count": 8,
+    "best_team": "Fordham",
+    "best_team_raa": -0.42,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 23
+  },
+  {
+    "conference": "Patriot League",
+    "avg_raa": -2.43,
+    "team_count": 7,
+    "best_team": "Boston U.",
+    "best_team_raa": 3.57,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 24
+  },
+  {
+    "conference": "America East Conference",
+    "avg_raa": -2.93,
+    "team_count": 5,
+    "best_team": "Bryant",
+    "best_team_raa": -2.08,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 25
+  },
+  {
+    "conference": "Ohio Valley Conference",
+    "avg_raa": -2.95,
+    "team_count": 11,
+    "best_team": "Murray St.",
+    "best_team_raa": 0.46,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 26
+  },
+  {
+    "conference": "Horizon League",
+    "avg_raa": -3.06,
+    "team_count": 7,
+    "best_team": "Robert Morris",
+    "best_team_raa": -0.74,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 27
+  },
+  {
+    "conference": "Metro Atlantic Athletic Conference",
+    "avg_raa": -4.47,
+    "team_count": 13,
+    "best_team": "Marist",
+    "best_team_raa": -1.54,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 28
+  },
+  {
+    "conference": "Southwestern Athletic Conference",
+    "avg_raa": -6.41,
+    "team_count": 12,
+    "best_team": "Prairie View",
+    "best_team_raa": -0.91,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 29
+  },
+  {
+    "conference": "Northeast Conference",
+    "avg_raa": -6.81,
+    "team_count": 9,
+    "best_team": "LIU",
+    "best_team_raa": -3.76,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 30
+  },
+  {
+    "conference": "Mid-Eastern Athletic Conference",
+    "avg_raa": -7.25,
+    "team_count": 9,
+    "best_team": "Howard",
+    "best_team_raa": -1.83,
+    "top25_teams": 0,
+    "projected_tourney_teams": 1,
+    "rank": 31
+  }
+]
