@@ -582,6 +582,7 @@
         <button class="tab-btn" onclick="switchTab(event, 'conferences')">Conference Rankings</button>
         <button class="tab-btn" onclick="switchTab(event, 'bracketology')">2026 Bracketology (64-Team)</button>
         <button class="tab-btn" onclick="switchTab(event, 'winprob')">Win Probability Machine</button>
+        <button class="tab-btn" onclick="switchTab(event, 'portal')">Transfer Portal Simulator</button>
     </div>
 
     <!-- Kahl Index Rankings Tab -->
@@ -762,7 +763,61 @@
         </div>
     </div>
 </div>
+<!-- Transfer Portal Simulator Tab -->
+    <div id="portal" class="tab-content">
+        <div class="wpm-card">
+            <div class="wpm-header">
+                <h2>Transfer Portal Simulator</h2>
+                <p>Drop any D-I hitter onto a new team's schedule to project their raw RC7 against that caliber of pitching and lineup impact</p>
+            </div>
 
+            <div class="wpm-selectors" style="grid-template-columns: 1fr 1fr;">
+                <div class="wpm-select-box">
+                    <label for="portal-player-search">1. Search & Select Hitter</label>
+                    <input type="text" id="portal-player-search" placeholder="Search name (e.g. Victoria Altamirano)..."
+                        oninput="renderPortalPlayerOptions()"
+                        style="background-color: var(--bg-color); color: var(--text-main); border: 1px solid var(--border-color); border-radius: 8px; padding: 10px 14px; font-size: 0.92rem; margin-bottom: 6px;">
+                    <select id="portal-player-select" onchange="updatePortalSimulator()"></select>
+                </div>
+
+                <div class="wpm-select-box" style="justify-content: flex-end;">
+                    <label for="portal-team-select">2. Destination Team</label>
+                    <select id="portal-team-select" onchange="updatePortalSimulator()"></select>
+                </div>
+            </div>
+
+            <div class="wpm-results-grid">
+                <div class="wpm-stat-box">
+                    <div class="wpm-stat-label">True Talent (Adj RC7)</div>
+                    <div class="wpm-stat-value" id="portal-adj-rc7" style="color: var(--accent-color);">—</div>
+                    <div class="wpm-stat-sub" id="portal-orig-sub">Current: —</div>
+                </div>
+
+                <div class="wpm-stat-box spread-box">
+                    <div class="wpm-stat-label">Projected RC7 at New Team</div>
+                    <div class="wpm-stat-value" id="portal-proj-rc7" style="color: #34d399;">—</div>
+                    <div class="wpm-stat-sub" id="portal-shift-sub">Schedule Shift: —</div>
+                </div>
+
+                <div class="wpm-stat-box">
+                    <div class="wpm-stat-label">Lineup Offense Lift</div>
+                    <div class="wpm-stat-value" id="portal-lift" style="color: #fbbf24;">—</div>
+                    <div class="wpm-stat-sub" id="portal-ortg-sub">New Team R/7: —</div>
+                </div>
+            </div>
+
+            <table class="wpm-compare-table">
+                <thead>
+                    <tr>
+                        <th id="portal-th-orig">Current Team</th>
+                        <th>Metric</th>
+                        <th id="portal-th-dest">Destination Team</th>
+                    </tr>
+                </thead>
+                <tbody id="portal-compare-body"></tbody>
+            </table>
+        </div>
+    </div>
 <script>
     let allTeams = [];
     let teamConfLookup = {};
@@ -980,7 +1035,96 @@
             </tr>
         `).join('');
     }
+// 4. TRANSFER PORTAL SIMULATOR
+    let teamOpafLookup = {};
 
+    function initPortalSimulator() {
+        const opafBuckets = {};
+        for (const p of qualifiedPlayers) {
+            if (p.team && Number(p.OPAF) > 0) {
+                (opafBuckets[p.team] ||= []).push(Number(p.OPAF));
+            }
+        }
+        for (const [tm, vals] of Object.entries(opafBuckets)) {
+            teamOpafLookup[tm] = vals.reduce((a, b) => a + b, 0) / vals.length;
+        }
+
+        const teamSelect = document.getElementById('portal-team-select');
+        const sortedTeams = [...allTeams].sort((a, b) => a.team.localeCompare(b.team));
+        teamSelect.innerHTML = sortedTeams.map(t =>
+            `<option value="${t.team}">#${t.rank} ${t.team} (${t.conference})</option>`
+        ).join('');
+
+        renderPortalPlayerOptions();
+    }
+
+    function renderPortalPlayerOptions() {
+        const q = (document.getElementById('portal-player-search').value || '').toLowerCase().trim();
+        const select = document.getElementById('portal-player-select');
+        const sorted = [...qualifiedPlayers].sort((a, b) => Number(b.RC7_adj) - Number(a.RC7_adj));
+        const filtered = q
+            ? sorted.filter(p => `${p.player_name} ${p.team}`.toLowerCase().includes(q))
+            : sorted;
+
+        select.innerHTML = filtered.map(p => {
+            const idx = qualifiedPlayers.indexOf(p);
+            return `<option value="${idx}">${p.player_name} (${p.team}) — Adj RC7: ${Number(p.RC7_adj).toFixed(2)}</option>`;
+        }).join('');
+
+        updatePortalSimulator();
+    }
+
+    function updatePortalSimulator() {
+        const pIdx = Number(document.getElementById('portal-player-select').value);
+        const destName = document.getElementById('portal-team-select').value;
+        const p = qualifiedPlayers[pIdx];
+        const destTeam = allTeams.find(t => t.team === destName);
+        if (!p || !destTeam) return;
+
+        const origTeam = allTeams.find(t => t.team === p.team);
+        const rawRc7 = Number(p.RC7_raw);
+        const origOpaf = Number(p.OPAF || 1.0);
+        const adjRc7 = Number(p.RC7_adj);
+        const destOpaf = teamOpafLookup[destName] || 1.0;
+
+        // Projected raw RC7 facing the destination team's schedule pitching
+        const projRawRc7 = adjRc7 / destOpaf;
+        const pctShift = rawRc7 > 0 ? ((projRawRc7 - rawRc7) / rawRc7) * 100 : 0;
+
+        // Lineup offense lift (1/9th of batting order)
+        const baseR7 = Number(destTeam.r_per_7 || 5.0);
+        const newR7 = baseR7 + (adjRc7 - baseR7) / 9;
+        const lift = newR7 - baseR7;
+
+        document.getElementById('portal-adj-rc7').textContent = adjRc7.toFixed(2);
+        document.getElementById('portal-orig-sub').textContent = `${p.team} Raw RC7: ${rawRc7.toFixed(2)}`;
+        document.getElementById('portal-proj-rc7').textContent = projRawRc7.toFixed(2);
+        document.getElementById('portal-shift-sub').textContent =
+            `Schedule Shift: ${pctShift >= 0 ? '+' : ''}${pctShift.toFixed(1)}% vs. ${p.team}`;
+        document.getElementById('portal-lift').textContent = `${lift >= 0 ? '+' : ''}${lift.toFixed(2)} R/7`;
+        document.getElementById('portal-ortg-sub').textContent = `New ${destName} R/7: ${newR7.toFixed(2)}`;
+
+        document.getElementById('portal-th-orig').textContent = `${p.team}${origTeam ? ` (#${origTeam.rank})` : ''}`;
+        document.getElementById('portal-th-dest').textContent = `${destName} (#${destTeam.rank})`;
+
+        document.getElementById('portal-compare-body').innerHTML = `
+            <tr>
+                <td>${rawRc7.toFixed(2)}</td>
+                <td><strong>Projected Raw RC7</strong></td>
+                <td><strong>${projRawRc7.toFixed(2)}</strong></td>
+            </tr>
+            <tr>
+                <td>${origOpaf.toFixed(3)}</td>
+                <td><strong>Schedule Pitching Factor (OPAF)</strong></td>
+                <td>${destOpaf.toFixed(3)}</td>
+            </tr>
+            <tr>
+                <td>${origTeam ? Number(origTeam.r_per_7).toFixed(2) : '—'}</td>
+                <td><strong>Team Runs / 7 Innings</strong></td>
+                <td>${baseR7.toFixed(2)} → <strong>${newR7.toFixed(2)}</strong></td>
+            </tr>
+        `;
+    }
     // 4. 2026 4-QUADRANT BRACKET BUILDER
     function build2026BracketFromTeams(teams) {
         const ranked = [...teams].sort((a, b) => a.rank - b.rank);
