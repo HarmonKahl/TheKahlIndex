@@ -428,24 +428,13 @@ def build_team_rows(games):
 
 
 def mark_duplicates(games):
+    # Game IDs are the source's unique identifiers. Do not infer duplicates
+    # from matching date/team/score: tournament games and doubleheaders can
+    # legitimately share those values. The scoreboard parser already
+    # deduplicates repeated entries carrying the same game ID.
     for g in games.values():
         g["duplicate_of"] = ""
-    groups = {}
-    for g in games.values():
-        if is_final(g):
-            key = (g["date"], frozenset({(g["away_team"], g["away_score"]), (g["home_team"], g["home_score"])}))
-            groups.setdefault(key, []).append(g)
-    n = 0
-    for members in groups.values():
-        members.sort(key=lambda g: int(g["game_id"]))
-        kept = [members[0]]
-        for g in members[1:]:
-            if min(abs(int(g["game_id"]) - int(k["game_id"])) for k in kept) > 50:
-                g["duplicate_of"] = members[0]["game_id"]
-                n += 1
-            else:
-                kept.append(g)
-    return n
+    return 0
 
 
 def fetch_official_team_scoring(season):
@@ -509,6 +498,7 @@ def main():
     ap.add_argument("--end", help="last date YYYY-MM-DD")
     ap.add_argument("--out-dir", default=".")
     ap.add_argument("--full-refresh", action="store_true", help="ignore saved files and redo everything")
+    ap.add_argument("--scan-all-dates", action="store_true", help="rescan every calendar date in the selected range, ignoring date checkpoints but preserving saved game data")
     ap.add_argument("--no-boxscores", action="store_true", help="games + innings only")
     ap.add_argument("--audit-only", action="store_true")
     ap.add_argument("--no-audit", action="store_true")
@@ -546,7 +536,14 @@ def main():
 
     start = date.fromisoformat(args.start) if args.start else date(season, 1, 1)
     end = date.fromisoformat(args.end) if args.end else min(today, date(season, 12, 31))
-    cand = {d for d in season_dates(season) if start <= d <= end}
+    # Do not rely on schedule-alt to define the season's game dates: NCAA may
+    # omit postseason/conference tournament dates there while the scoreboard
+    # endpoint still has the games. Scan every date in the requested range.
+    cand = set()
+    d = start
+    while d <= end:
+        cand.add(d)
+        d += timedelta(days=1)
     d = max(start, end - timedelta(days=RECHECK_DAYS - 1))
     while d <= end:
         cand.add(d)
@@ -554,7 +551,8 @@ def main():
     have_dates = {g["date"] for g in games.values()} | completed_dates
     todo = set()
     for d in cand:
-        if d.isoformat() not in have_dates or d >= end - timedelta(days=RECHECK_DAYS - 1):
+        if args.full_refresh or args.scan_all_dates or d.isoformat() not in have_dates \
+                or d >= end - timedelta(days=RECHECK_DAYS - 1):
             todo.add(d)
     for g in games.values():
         gd = date.fromisoformat(g["date"])
@@ -581,13 +579,12 @@ def main():
                 for k in keep:
                     new[k] = old.get(k)
             games[new["game_id"]] = new
+        # Preserve previously saved games if NCAA omits them from a later
+        # scoreboard response. A missing feed entry is not proof the game
+        # never happened (this can occur with postseason data).
         for gid in [k for k, g in games.items() if g["date"] == d.isoformat() and k not in fresh_ids]:
-            if is_final(games[gid]) and games[gid].get("box_status") == "ok":
-                print(f"  note: final game {gid} ({games[gid]['away_team']} @ {games[gid]['home_team']}) "
-                      f"vanished from the {d} scoreboard; keeping it")
-            else:
-                del games[gid]
-                players.pop(gid, None)
+            print(f"  note: saved game {gid} ({games[gid]['away_team']} @ {games[gid]['home_team']}) "
+                  f"not returned on {d} scoreboard; preserving existing record")
         if all(is_final(g) for g in fresh) and d < today - timedelta(days=RECHECK_DAYS):
             completed_dates.add(d.isoformat())
         if i % 20 == 0 or i == len(todo):
