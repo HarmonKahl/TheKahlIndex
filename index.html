@@ -1467,7 +1467,7 @@
             renderRatingsTable();
             initWinProbMachine();
 
-            if (playersRes.ok) {
+           if (playersRes.ok) {
                 const rawPlayers = await playersRes.json();
                 qualifiedPlayers = rawPlayers
                     .filter(p => p.qualified !== false)
@@ -1482,6 +1482,7 @@
                 const pConfs = [...new Set(qualifiedPlayers.map(p => p.conference).filter(Boolean))].sort();
                 pConfs.forEach(c => pConfSel.insertAdjacentHTML('beforeend', `<option value="${c}">${c}</option>`));
                 onPlayerConfChange();
+                initPortalSimulator();
 
                 document.getElementById('players-loading').style.display = 'none';
                 document.getElementById('players-wrapper').style.display = 'block';
