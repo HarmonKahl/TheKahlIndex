@@ -1,0 +1,69 @@
+import time
+import requests
+
+BASE_URL = "https://ncaa-api.henrygd.me"  #
+
+
+def test_d2_softball(year="2026", month="04", day="18"):
+  """Test pulling D2 softball scoreboard and one boxscore from ncaa-api."""
+  scoreboard_url = (
+      f"{BASE_URL}/scoreboard/softball/d2/{year}/{month}/{day}/all-conf"
+  )
+  print(f"1. Fetching scoreboard: {scoreboard_url}")
+
+  resp = requests.get(scoreboard_url, timeout=15)
+  if resp.status_code != 200:
+    print(f"Scoreboard failed! HTTP {resp.status_code}: {resp.text[:200]}")
+    return
+
+  data = resp.json()
+  games = data.get("games", [])
+  print(f"Found {len(games)} D2 games on {year}-{month}-{day}.\n")
+
+  if not games:
+    print("No games returned for this date. Try another spring weekend date.")
+    return
+
+  # Print the first 5 games as a quick sanity check
+  first_game_id = None
+  for i, item in enumerate(games[:5], start=1):
+    game = item.get("game", {})
+    game_id = game.get("gameID") or game.get("url", "").rstrip("/").split("/")[
+        -1
+    ]
+    away = game.get("away", {})
+    home = game.get("home", {})
+
+    away_name = away.get("names", {}).get("short", "Unknown")
+    home_name = home.get("names", {}).get("short", "Unknown")
+    away_score = away.get("score", "-")
+    home_score = home.get("score", "-")
+    state = game.get("gameState", "unknown")
+
+    print(
+        f"  {i}. [{game_id}] {away_name} ({away_score}) @ {home_name}"
+        f" ({home_score}) — {state}"
+    )
+
+    if not first_game_id and game_id:
+      first_game_id = game_id
+
+  # Respect the 3 req/sec rate limit on the public API
+  if first_game_id:
+    time.sleep(0.5)
+    boxscore_url = f"{BASE_URL}/game/{first_game_id}/boxscore"
+    print(f"\n2. Testing boxscore fetch: {boxscore_url}")
+
+    box_resp = requests.get(boxscore_url, timeout=15)
+    print(f"Boxscore HTTP status: {box_resp.status_code}")
+
+    if box_resp.status_code == 200:
+      box_data = box_resp.json()
+      print(f"Boxscore top-level keys: {list(box_data.keys())}")
+    else:
+      print("Boxscore unavailable or empty for this game.")
+
+
+if __name__ == "__main__":
+  # Test a busy Saturday in mid-April 2026
+  test_d2_softball("2026", "04", "18")
